@@ -1,3 +1,5 @@
+
+
 ## Markdown Garden
 
 A little corner of the Internet that's all about Markdown.
@@ -8,7 +10,7 @@ This guide assumes that you already have Git, Ruby, RubyGems, and Bundler
 installed on your development machine.
 
 ```
-git clone git://github.com/chrisalley/markdown-garden.git
+git clone https://github.com/chrisalley/markdown-garden.git
 cd markdown-garden
 bundle
 bundle exec middleman
